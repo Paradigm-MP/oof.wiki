@@ -1,3 +1,5 @@
+The `UI` singleton class is a client-side class used to create new UI element for your gamemode using HTML, CSS, and JS. If you want to display information on the screen without using natives, you'll be using this.
+
 ### `UI`
 - Singleton class for UI management
 

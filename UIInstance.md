@@ -6,11 +6,13 @@ Note: only the UI instance on top will receive mouse clicks. To receive mouse cl
 
 ### `UIInstance:CallEvent(event_name, data)`
 - Calls an event on a specific UI instance.
+- The UI instance can listen for the event with [`OOF.Subscribe`](https://github.com/Paradigm-MP/oof/wiki/JavaScript-UI-Methods#oofsubscribeevent_name-callback).
 - `event_name` (string): name of the event that you want to call
 - `data` (table): table of data you want to send with the event
 
 ### `UIInstance:Subscribe(event_name, callback)`
 - Subscribes to an event called from the Javascript portion of the UI instance, meaning that when the JS code calls `OOF.CallEvent(event_name, data)`, it will be received here.
+- The UI instance can call the event with [`OOF.CallEvent`](https://github.com/Paradigm-MP/oof/wiki/JavaScript-UI-Methods#oofcalleventevent_name-data).
 - `event_name` (string): name of the event you want to subscribe to
 - `callback` (function): function to be called when the event name is called from the UI
 

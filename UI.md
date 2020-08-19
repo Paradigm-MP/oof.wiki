@@ -1,10 +1,7 @@
 The `UI` singleton class is a client-side class used to create new UI element for your gamemode using HTML, CSS, and JS. If you want to display information on the screen without using natives, you'll be using this.
 
-### `UI`
-- Singleton class for UI management
-
 ### `UI:Create(args)`
-- Creates a new [UIInstance]() and creates a new HTML window.
+- Creates a new [`UIInstance`](https://github.com/Paradigm-MP/oof/wiki/UIInstance) and creates a new HTML window.
 - args (in table):
   - `name` (string): name of the UI instance you want to create. Must be unique.
   - `path` (string): path to the HTML page to load. Must be relative to resource, eg `lobby/client/html/index.html` (where your resource name is `gamemode`, or anything else. `lobby` is a module within your resource.)

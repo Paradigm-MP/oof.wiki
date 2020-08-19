@@ -1,7 +1,8 @@
 The `KeyValueStore` singleton class is a server-side key-value storage utility with persistence, meaning that the values are kept between server executions in the database.
 
 In this example, every time a player sends a message we store it using `KeyValueStore:Set`.
-To retrieve the value once it has been stored, we use `KeyValueStore:Get` and supply a function that will be called with the value
+To retrieve the value once it has been stored, we use `KeyValueStore:Get` and supply a function that will be called with the value.
+To delete the value, we could do `KeyValueStore:Delete("MostRecentChatMessage")`
 ```
 Events:Subscribe("PlayerChat", function(args)
     KeyValueStore:Set("MostRecentChatMessage", args.text)
@@ -10,6 +11,8 @@ Events:Subscribe("PlayerChat", function(args)
     end)
 end)
 ```
+
+Types supported by KeyValueStore are string, number, boolean, table (json serialization), and nil
 
 Notes:
 1. If a key does not exist, then `KeyValueStore:Get` will return `nil`

@@ -16,4 +16,4 @@ Types supported by KeyValueStore are string, number, boolean, table (json serial
 
 Notes:
 1. If a key does not exist, then `KeyValueStore:Get` will return `nil`
-2. Although internally we are interacting asynchronously with a database to implement the storage for this utility, eager caching is used so that all changes have the appearance of immediately taking effect. Caching is done whenever possible and multiple outstanding :Get requests for the same key are aggregated into one call to the database. In other words, the database usage is highly optimized and minimized.
+2. Although internally we are interacting asynchronously with a database to implement the storage for this utility, eager caching is used so that all changes have the appearance of immediately taking effect. Caching is done whenever possible and multiple outstanding :Get requests for the same key are aggregated into one call to the database. In other words, the database interaction is minimized as much as possible.

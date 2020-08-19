@@ -1,4 +1,4 @@
-The `KeyValueStore` singleton class is a server-side value storage utility with persistence, meaning that the values are kept between server executions in the database.
+The `KeyValueStore` singleton class is a server-side key-value storage utility with persistence, meaning that the values are kept between server executions in the database.
 
 In this example, every time a player sends a message we store it using `KeyValueStore:Set`.
 To retrieve the value once it has been stored, we use `KeyValueStore:Get` and supply a function that will be called with the value

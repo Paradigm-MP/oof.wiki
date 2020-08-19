@@ -8,6 +8,7 @@ The `UI` singleton class is a client-side class used to create new UI element fo
 - args (in table):
   - `name` (string): name of the UI instance you want to create. Must be unique.
   - `path` (string): path to the HTML page to load. Must be relative to resource, eg `lobby/client/html/index.html` (where your resource name is `gamemode`, or anything else. `lobby` is a module within your resource.)
+  - `css` (optional, string): extra CSS you would like to apply to this UI instance. Great for restricting the size of a UI instance to only a certain portion of the screen.
 - returns: `UIInstance` of the instance you just created
 
 ### `UI:GetSize()`

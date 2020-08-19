@@ -1,4 +1,4 @@
-While in JavaScript land, we have some methods accessible to us that allow us to communicate back to the client in Lua land. Keep in mind that the JavaScript here must be included in an HTML file that was created using [`UI:Create`](https://github.com/Paradigm-MP/oof/wiki/UI#uicreateargs). By doing this, we automatically get these nice methods to use.
+While in JavaScript land, we have some methods accessible to us that allow us to communicate back to the client in Lua land. **Keep in mind that the JavaScript here must be included in an HTML file that was created using** [`UI:Create`](https://github.com/Paradigm-MP/oof/wiki/UI#uicreateargs). By doing this, we automatically get these nice methods to use.
 
 ### `OOF.GetFocus(elem)`
 - Focuses on a certain element. Great for setting focus on inputs, like textboxes.

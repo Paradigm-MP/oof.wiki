@@ -24,6 +24,8 @@ KeyValueStore:Get(keys_to_get, function(values)
 end)
 ```
 
+
+
 Types supported by KeyValueStore are string, number, boolean, table (json serialization), and nil
 
 Notes:

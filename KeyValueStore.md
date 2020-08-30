@@ -15,7 +15,6 @@ Events:Subscribe("ChatMessage", function(args)
 end)
 ```
 
-<br>
 You might run into the use case where you want to retrieve multiple values concurrently. Rather than nesting the Get requests, you can supply a table of values to `KeyValueStore:Get` like this:
 ```
 local keys_to_get = {"MyKey1", "MyKey2"}
@@ -25,7 +24,6 @@ KeyValueStore:Get(keys_to_get, function(values)
 end)
 ```
 
-<br>
 Types supported by KeyValueStore are string, number, boolean, table (json serialization), and nil
 
 Notes:

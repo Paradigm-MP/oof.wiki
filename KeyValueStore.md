@@ -4,7 +4,7 @@ In this example, every time a player sends a message we store it using `KeyValue
 To retrieve the value once it has been stored, we use `KeyValueStore:Get` and supply a function that will be called with the value.
 To delete the value, we could do `KeyValueStore:Delete("MostRecentChatMessage")`
 ```
-Events:Subscribe("PlayerChat", function(args)
+Events:Subscribe("ChatMessage", function(args)
     KeyValueStore:Set("MostRecentChatMessage", args.text)
     KeyValueStore:Get("MostRecentChatMessage", function(value)
         print("The most recent chat message is:", value)
